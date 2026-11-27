@@ -3,7 +3,7 @@
 # which goes in a tap repository's Casks/ folder.
 cask "darksphere" do
   version "0.9.0"
-  sha256 "9d14618f7baf5b22d33a16e263ea0cc28bec5c663b0bb454a9ed05b500b44921"
+  sha256 "a1de9eae36124724e7542d995b6f6811f5e4839f1f6523b3ef64a2b5fdf76ee5"
 
   url "https://github.com/gitpcl/darksphere-releases/releases/download/v#{version}/Darksphere-#{version}.zip"
   name "Darksphere"
