@@ -2,8 +2,8 @@
 # checksum and repository and writes the result to build/release/darksphere.rb,
 # which goes in a tap repository's Casks/ folder.
 cask "darksphere" do
-  version "0.9.2"
-  sha256 "234705de4a975d9bf31eb53c4c9164f1156fcdff85b0e3cb35f19768283efc2f"
+  version "0.9.3"
+  sha256 "e4b9473791be9bdd9dc55fa46cbc918c505a804c26cb7b79fd76255cdde6fc96"
 
   url "https://github.com/gitpcl/darksphere-releases/releases/download/v#{version}/Darksphere-#{version}.zip"
   name "Darksphere"
